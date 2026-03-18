@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider Form</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f2f2f2;
+    }
+    .form-container {
+      max-width: 500px;
+      margin: 60px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="form-container">
+    <h3 class="text-center mb-4">Add Slider</h3>
+
+    <form action="/addSlider" method="POST" enctype="multipart/form-data">
+
+      <!-- Slider Title -->
+      <div class="mb-3">
+        <label for="sliderTitle" class="form-label">Slider Title</label>
+        <input 
+          type="text" 
+          class="form-control" 
+          id="sliderTitle" 
+          name="sliderTitle" 
+          placeholder="Enter slider title" 
+          required>
+      </div>
+
+      <!-- Slider Caption -->
+      <div class="mb-3">
+        <label for="sliderCaption" class="form-label">Slider Caption</label>
+        <textarea 
+          class="form-control" 
+          id="sliderCaption" 
+          name="sliderCaption" 
+          rows="3" 
+          placeholder="Enter slider caption"
+          required></textarea>
+      </div>
+
+      <!-- Slider Image -->
+      <div class="mb-3">
+        <label for="sliderImage" class="form-label">Slider Image</label>
+        <input 
+          type="file" 
+          class="form-control" 
+          id="sliderImage" 
+          name="sliderImage" 
+          required>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-primary w-100">
+        Submit Slider
+      </button>
+
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
